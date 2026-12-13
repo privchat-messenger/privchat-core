@@ -1,0 +1,6 @@
+headers = privchat_voz.h
+headerFilter = privchat_voz.h
+package = es.secureaudit.voz
+staticLibraries = libprivchat_voz.a
+# whisper.cpp solo con CPU: en ARM, NEON y Accelerate (BLAS del sistema).
+linkerOpts = -lc++ -framework Accelerate

@@ -1,0 +1,6 @@
+headers = privchat_traductor.h
+headerFilter = privchat_traductor.h
+package = es.secureaudit.traductor
+staticLibraries = libprivchat_traductor.a
+# Marian en ARM: BLAS y LAPACK del sistema (Accelerate) e iconv.
+linkerOpts = -lc++ -liconv -framework Accelerate

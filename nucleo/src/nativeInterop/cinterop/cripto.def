@@ -1,0 +1,5 @@
+headers = privchat_cripto.h
+headerFilter = privchat_cripto.h
+package = es.secureaudit.cripto
+# Sin staticLibraries: los pc_* van dentro de libprivchat_arti.a (arti.def), la unica biblioteca de Rust que se enlaza en iOS.
+linkerOpts = -framework Security -framework CoreFoundation

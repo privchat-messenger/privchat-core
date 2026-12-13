@@ -1,0 +1,5 @@
+headers = lyrebird.h
+headerFilter = lyrebird.h
+package = es.secureaudit.lyrebird
+staticLibraries = liblyrebird.a
+linkerOpts = -framework CoreFoundation -framework Security -lresolv

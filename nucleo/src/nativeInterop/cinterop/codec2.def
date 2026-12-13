@@ -1,0 +1,6 @@
+headers = privchat_codec2.h
+headerFilter = privchat_codec2.h
+package = es.secureaudit.codec2
+# Sin staticLibraries: las privchat_codec2_* van dentro de libprivchat_arti.a
+# (arti.def las reexporta), la unica biblioteca de Rust que se enlaza en iOS
+# (docs/diseno-codec2-voip.md §7).

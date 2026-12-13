@@ -1,0 +1,5 @@
+headers = privchat_arti.h
+headerFilter = privchat_arti.h
+package = es.secureaudit.arti
+staticLibraries = libprivchat_arti.a
+linkerOpts = -framework Security -framework CoreFoundation -framework SystemConfiguration -lresolv -framework VideoToolbox -framework CoreMedia -framework CoreVideo
