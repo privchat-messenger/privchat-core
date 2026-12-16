@@ -16,7 +16,7 @@ Every app (Android, desktop, iPhone, bot) compiles this same core. **Start here 
 | `gradle/`, `gradlew`, `*.gradle.kts` | the build, with the checksum of every library in `gradle/verification-metadata.xml` |
 | `herramientas/` | generators of the third-party notice, the language model packages and the built-in world map |
 
-This snapshot corresponds to **Android 2.36.1 (build 109), desktop 1.28.0, iPhone 1.6.1 (55) and PrivChat Live 1.28.0**.
+This snapshot corresponds to **Android 2.36.2 (build 110), desktop 1.28.0, iPhone 1.6.1 (55) and PrivChat Live 1.28.0**.
 
 ## Build it
 

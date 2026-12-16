@@ -41,7 +41,7 @@ for NAME in $REPOS; do
   git -C ".sources/$REPO" checkout -q "$COMMIT"
   # Everything but the files that every repository has at its root.
   (cd ".sources/$REPO" && git ls-files -z \
-    | grep -zvxE 'README\.md|LICENSE|SECURITY\.md|CONTRIBUTING\.md|CHANGELOG\.md|\.gitattributes|\.gitignore' \
+    | grep -zvxE 'README\.md|LICENSE|SECURITY\.md|CONTRIBUTING\.md|CHANGELOG\.md|\.gitattributes|\.gitignore|\.gitmodules|core|native|fastlane/.*' \
     | tar --null -T - -cf -) | tar xf -
   echo "$REPO $(git -C ".sources/$REPO" rev-parse --short HEAD)"
 done

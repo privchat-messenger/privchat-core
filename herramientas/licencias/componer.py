@@ -70,7 +70,7 @@ NATIVOS = [
     # En Windows, macOS e iPhone la voz es la del sistema: no se reparte nada.
     ("sherpa-onnx (la voz sintética en el aparato; Android y Linux)", "2.0.3 (38016c6e)", "Apache-2.0", ["android", "escritorio"], "habla-sherpa-onnx.txt"),
     ("Modelo Supertonic-3 (Supertone; se descarga en el paquete de voz sintética)", "int8, 2026-05-11", "OpenRAIL-M", ["android", "escritorio"], "habla-modelo-supertonic.txt"),
-    ("ONNX Runtime (en sherpa-onnx)", "1.28.2", "MIT", ["android", "escritorio"], "habla-onnxruntime.txt"),
+    ("ONNX Runtime (en sherpa-onnx)", "1.28.2 (en Android, 1.28.0)", "MIT", ["android", "escritorio"], "habla-onnxruntime.txt"),
     ("Componentes de terceros de ONNX Runtime", "(los de ONNX Runtime 1.28)", "varias (ver el texto)", ["android", "escritorio"], "habla-onnxruntime-terceros.txt"),
     ("kaldi-native-fbank (en sherpa-onnx)", "1.23.1", "Apache-2.0", ["android", "escritorio"], "habla-kaldi-native-fbank.txt"),
     ("kaldi-decoder (en sherpa-onnx)", "0.4.0", "Apache-2.0", ["android", "escritorio"], "habla-kaldi-decoder.txt"),

@@ -38,3 +38,4 @@ identidad.properties
 # Produced by the native builds.
 /nativo/
 /third-party/
+/web/

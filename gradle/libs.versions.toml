@@ -28,6 +28,8 @@ work = "2.11.2"
 zxing = "3.5.4"
 camerax = "1.6.2"
 fragment = "1.9.0"
+# La misma que enlaza habla-jni/construir-android.sh: se cambian las dos a la vez.
+onnxruntime = "1.28.0"
 coroutines = "1.11.0"
 sqliteJdbcCifrado = "3.53.4.0"
 orgJson = "20260814"
@@ -68,6 +70,8 @@ androidx-camera-video = { group = "androidx.camera", name = "camera-video", vers
 # obsoleta (aviso de 2026-09). Declararla aqui fuerza la resolucion a una
 # version mantenida; se quita cuando CameraX deje de arrastrarla.
 androidx-fragment = { group = "androidx.fragment", name = "fragment", version.ref = "fragment" }
+# El motor de la voz sintetica (libprivchat_habla.so) en Android.
+onnxruntime-android = { group = "com.microsoft.onnxruntime", name = "onnxruntime-android", version.ref = "onnxruntime" }
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
 # sqlite-jdbc con SQLite3MultipleCiphers dentro (bifurcacion mantenida de xerial): abre bases SQLCipher 4 desde una JVM de escritorio. Solo lo usa el demonio y los tests del nucleo; la app sigue con sqlcipher-android.
 sqlite-jdbc-cifrado = { group = "io.github.willena", name = "sqlite-jdbc", version.ref = "sqliteJdbcCifrado" }

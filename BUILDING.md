@@ -20,7 +20,7 @@ PrivChat Live is built from its own repository, `privchat-live`.
 |---|---|
 | everything | JDK 21 and git. Gradle comes with `./gradlew` |
 | the Android app | Android SDK with platform 37, and `ANDROID_HOME` set or `sdk.dir` in `local.properties` |
-| the Rust libraries | Rust (releases are built with 1.96.0); on Linux also `pkg-config` and the headers of ALSA, D-Bus, V4L, X11 and PipeWire that the crates ask for |
+| the Rust libraries | Rust; on Linux also `pkg-config` and the headers of ALSA, D-Bus, V4L, X11 and PipeWire that the crates ask for |
 | the Rust libraries for Android | [cargo-ndk](https://github.com/bbqsrc/cargo-ndk) and NDK 27.2.12479018, with `ANDROID_NDK_HOME` set |
 | lyrebird | Go 1.24 or later |
 | the C++ libraries | CMake, a C++17 compiler, Python 3; for Monero also autoconf, automake, libtool, bison, gperf |
@@ -82,6 +82,13 @@ export RAIZ="$PWD/third-party"
 bash voz-jni/construir-linux.sh
 bash traductor-jni/construir-linux.sh
 bash habla-jni/construir-linux.sh
+```
+
+For Android there is one script that builds all of them, the Rust ones and lyrebird included, on Linux. It checks the versions of Rust, Go and the NDK that it needs, and the result does not depend on the folder:
+
+```
+bash get-third-party.sh
+NDK=/path/to/android-ndk-r27c bash build-android-libs.sh
 ```
 
 Next to each `construir-linux.sh` there is a `construir-android.sh`, a `construir-windows.sh` (run on Linux, with MinGW-w64) and a `construir-apple.sh` (run on the Mac). The Android scripts take the ABI as their argument and the NDK from `NDK`. The comments at the top of each script say what it needs and where it leaves the library.
