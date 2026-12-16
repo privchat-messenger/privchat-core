@@ -130,7 +130,7 @@ object Lugares {
     }
 
     /**
-     * «Abrir en Google Maps» (decisión del usuario del 25-10-2026): una salida
+     * «Abrir en Google Maps» (decisión propia del 25-10-2026): una salida
      * explícita de PrivChat, siempre por el aviso de enlace externo, nunca sola
      * ni al recibir. Solo las coordenadas tal como vinieron; ni la etiqueta ni
      * el zoom (lo que Google no necesita, no se le da).

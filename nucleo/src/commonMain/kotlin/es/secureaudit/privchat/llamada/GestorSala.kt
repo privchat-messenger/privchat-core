@@ -494,7 +494,7 @@ class GestorSala(
         const val PIDE_CLAVE: Byte = GestorLlamadas.PIDE_CLAVE
 
         /**
-         * La **pantalla** compartida, por su propio flujo (prueba final del 30-11, opción B, elegida por el usuario): el
+         * La **pantalla** compartida, por su propio flujo (prueba final del 30-11, opción B): el
          * mismo encuadre que [VIDEO] (un mensaje de [EncuadreVideo.TAM] cada [EncuadreVideo.PERIODO_MS]), aparte. Con
          * cámara y pantalla a la vez, quien vigila la red ve el doble de vídeo hacia cada uno (unos 44 KB/s por enlace).
          */
@@ -535,7 +535,7 @@ class GestorSala(
         const val ESTADO_CAMARA = 0x02
 
         /**
-         * «No me mandes tu cámara» (01-12-2026, **cambio de cable aprobado por el usuario**: «Si, como dice la sesion»).
+         * «No me mandes tu cámara» (01-12-2026, **cambio de cable**).
          * Solo por el enlace con esa persona, y en negativo a propósito: quien no conoce el bit nunca lo pone y lo recibe
          * todo, como antes, sin anunciar ninguna capacidad (como [ESTADO_AHORA_NO]). Lo pone quien mira en los enlaces
          * cuyas cámaras no están entre sus [MAX_CAMARAS] (las elegidas a mano, las de la página que ve, las últimas que
@@ -1205,7 +1205,7 @@ class GestorSala(
             }
         }
         // Sin micrófono en este aparato (un PC sin él, como el Mac mini de las pruebas, o un teléfono sin el permiso).
-        // En una LLAMADA se entra hablando y se manda silencio, como en la 1:1 (decisión del usuario del 08-11); cambiado
+        // En una LLAMADA se entra hablando y se manda silencio, como en la 1:1 (decisión propia del 08-11); cambiado
         // el 01-12-2026: entrando a escuchar (§13.3, «mandar silencio sería ocupar sitio de hablante para nada») el Mac
         // no salía en el mosaico de nadie ni tenía cámara, pantalla ni voz distorsionada. Se le dice igual. En un
         // directo, como estaba: quien no emite escucha, y quien emite lo emite igual.
@@ -3080,9 +3080,7 @@ class GestorSala(
     private class Plaza(val peerId: String, val pantalla: Boolean, val desdeMs: Long)
 
     /**
-     * Qué vídeos recibo y pinto (§7.1; **el tope es por quien mira desde el 01-12-2026**, decisión del usuario: «que se
-     * quede en 4 pero que se vean todos los participantes y que se puedan activar las cámaras seleccionando la pantalla
-     * del miembro»). Antes eran las [MAX_CAMARAS] primeras que se encendían en la sala, y nadie más podía encender la
+     * Qué vídeos recibo y pinto (§7.1; **el tope es por quien mira desde el 01-12-2026**, decisión propia. Antes eran las [MAX_CAMARAS] primeras que se encendían en la sala, y nadie más podía encender la
      * suya; ahora cualquiera que hable la enciende, y cada uno recibe como mucho [MAX_CAMARAS] vídeos:
      *
      * - **Las pantallas compartidas**, todas (hasta [MAX_CAMARAS], por orden de llegada): el bit no las toca.

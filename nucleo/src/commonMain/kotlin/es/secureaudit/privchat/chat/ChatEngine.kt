@@ -2175,7 +2175,7 @@ class ChatEngine(
      * Hasta la 1.10.x todo adjunto viajaba en fragmentos de 1 MB pesara lo
      * que pesara: una nota de voz de 60 KB costaba 1 048 753 bytes en el
      * cable, el cuanto que solo emite el 1 % del relleno. Desde la 1.11.0 el
-     * bucket es el minimo, por decision del usuario del 05-09-2026
+     * bucket es el minimo, por decision propia del 05-09-2026
      * (docs/diseno-videollamadas.md §13, pregunta 3, ampliada de los clips a
      * todos los adjuntos): en el cable, fotos y notas se reparten entre los
      * cuatro cuantos que el relleno ya emite con sus pesos, en vez de
@@ -3234,7 +3234,7 @@ class ChatEngine(
                     // 2.23.1 (D): ya no hay «regla del msg_id». Un mensaje que ya
                     // teniamos no dice que el apreton sea viejo: tras rehacer, la
                     // cola se recifra CON LOS MISMOS ids (fallo 79), y el primero
-                    // en llegar podia ser uno cuyo ACK se perdio (el «jajaja» de
+                    // en llegar podia ser uno cuyo ACK se perdio (el «saludo» de
                     // un caso real): la regla anotaba el apreton nuevo como adoptado sin
                     // adoptarlo y todo lo suyo se tiraba despues como repetido. Las
                     // repeticiones las para el registro de apretones (arriba) y,
@@ -6774,7 +6774,7 @@ class ChatEngine(
      *
      * Al activarlas, mi mapa de capacidades sale **una vez** a cada miembro
      * con el que tengo sesion, haya enseñado FLAG_CAPACIDADES o no (O173,
-     * decision del usuario del 26-11-2026). Sin esto, quien solo lee no
+     * decision propia del 26-11-2026). Sin esto, quien solo lee no
      * enseña nunca el bit, nadie sabe que entiende las salas y a nadie se le
      * ofrece timbrarle. Es la unica vez que el mapa sale sin haber visto el
      * bit: cuesta un sobre de 1 KB por miembro, una sola vez (lo apunta

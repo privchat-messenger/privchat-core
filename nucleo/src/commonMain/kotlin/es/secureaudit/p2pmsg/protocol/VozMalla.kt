@@ -13,7 +13,7 @@ import es.secureaudit.p2pmsg.comun.EscritorBytes
  * - `modo`: [MODO_1300] (por defecto) o [MODO_1200]. Son los que trae el puerto
  *   Rust `codec2` bajo MIT; no hay 700C (docs/diseno-codec2-voip.md §7).
  * - `duración_ms`: para pintar la burbuja sin descodificar. Hasta 65 s caben en
- *   dos bytes; el tope de la nota es 30 s (decisión del usuario, 14-10).
+ *   dos bytes; el tope de la nota es 30 s (decisión propia, 14-10).
  * - las tramas son lo que devuelve el códec nativo: 7 bytes por trama de 40 ms
  *   en 1300, 6 en 1200.
  *
@@ -31,7 +31,7 @@ object VozMalla {
     /** Cabecera fija: marca(4) + modo(1) + duración_ms(2). */
     const val CABECERA = 4 + 1 + 2
 
-    /** El tope de la nota, en milisegundos (30 s, decisión del usuario). */
+    /** El tope de la nota, en milisegundos (30 s, decisión propia). */
     const val MAX_MS = 30_000
 
     data class Nota(val modo: Int, val duracionMs: Int, val tramas: ByteArray)

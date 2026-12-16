@@ -1,0 +1,40 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+build/
+target/
+__pycache__/
+local.properties
+
+# Signing material never goes into a repository.
+keystore.properties
+macos.properties
+identidad.properties
+*.jks
+*.keystore
+
+# Laid over this repository by get-sources.sh.
+/.sources/
+/app/
+/demonio/
+/docs/guia-bots.md
+/escritorio/
+/escritorio-app/
+/iosApp/
+/arti-jni/
+/ble-jni/
+/camara-jni/
+/codec2-jni/
+/cripto/
+/habla-jni/
+/monero-jni/
+/traductor-jni/
+/voz-jni/
+/pruebas/
+/get-third-party.sh
+
+# Produced by the native builds.
+/nativo/
+/third-party/

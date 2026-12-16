@@ -1,7 +1,7 @@
 package es.secureaudit.p2pmsg.mapa
 
 /**
- * El mapa del mundo que viene **de serie** (2.22.0, decisión del usuario del
+ * El mapa del mundo que viene **de serie** (2.22.0, decisión propia del
  * 25-10-2026): teselas de z0 a z5 dibujadas por nosotros con datos de Natural
  * Earth (dominio público) por `herramientas/mundo/generar-mundo.py`. Va
  * dentro de la app, de solo lectura, y está **debajo de todo**: si hay un

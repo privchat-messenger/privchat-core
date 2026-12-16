@@ -335,7 +335,7 @@ class DirectosCanal(
 
         /**
          * Espectadores a la vez con vídeo (§9.5): los mismos que con voz, por
-         * orden del usuario (28-11). Cada uno le cuesta a quien emite 26 KB/s
+         * decisión (28-11). Cada uno le cuesta a quien emite 26 KB/s
          * de subida: con el aforo lleno, 1,7 MB/s (6 GB por hora), y el diálogo
          * de «Emitir en directo» lo dice antes de empezar. Medido por Tor hasta
          * donde dice el §9.9; el número no está probado entero.
@@ -359,7 +359,7 @@ class DirectosCanal(
         /**
          * Con vídeo y en vivo, el primer segmento empieza a sonar **medio
          * segmento después de que al siguiente le toque salir** (segmento y
-         * medio de margen: orden del usuario, 28-11; §9.11). Quien mira lo ve
+         * medio de margen: decisión, 28-11; §9.11). Quien mira lo ve
          * con unos 25 s de retraso en vez de 20, y a cambio aguanta que un
          * segmento se retrase cinco segundos más sin quedarse sin sonido.
          * Solo cambia cuándo empieza a sonar: las peticiones salen cuando
@@ -373,7 +373,7 @@ class DirectosCanal(
 
         /**
          * Lo guardado **no tiene tope**: se guarda en el aparato de quien emite
-         * y cuánto gasta es cosa suya (orden del usuario, 28-11). Un directo de
+         * y cuánto gasta es cosa suya (decisión, 28-11). Un directo de
          * vídeo de las cuatro horas ocupa 369 MB (92 MB por hora); de voz, 37.
          * Lo único que lo para es el disco: con menos de esto libre deja de
          * guardarse y lo dice, para que un disco lleno no se lleve por delante
@@ -2183,7 +2183,7 @@ class DirectosCanal(
                         // dice `falta_ms`, menos lo que tardó esta respuesta): el margen es entonces lo que tarda en bajar un
                         // segmento frente a los diez segundos que dura, igual para todos, entren cuando entren.
                         //
-                        // Y medio segmento más (§9.11; orden del usuario, 28-11): con muchos mirando, las peticiones que el
+                        // Y medio segmento más (§9.11; decisión, 28-11): con muchos mirando, las peticiones que el
                         // tope de flujos de quien emite rechaza se reintentan uno o dos segundos después, y un camino de Tor
                         // lento tarda más; con cinco segundos más de margen esos retrasos no vacían el búfer. Ese medio
                         // segmento no se espera aquí —retrasaría la petición del siguiente, que tiene que salir a su hora—:

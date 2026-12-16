@@ -15,7 +15,7 @@ package es.secureaudit.p2pmsg.crypto
  * importa que actualizar la biblioteca no cambie ni un byte de lo que viaja
  * o de lo que hay guardado en el disco.
  *
- * **65 y no 44 ni 87.** Decision del usuario (08-09-2026): la categoria 3
+ * **65 y no 44 ni 87.** Decision (08-09-2026): la categoria 3
  * empareja con ML-KEM-768 y deja margen; el coste frente a la 44 son 640 B
  * mas de clave y 889 B mas por firma, que con el sello por respuesta del
  * canal y el QR compacto no cambian ningun bucket.

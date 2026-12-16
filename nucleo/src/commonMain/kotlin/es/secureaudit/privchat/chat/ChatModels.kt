@@ -312,7 +312,7 @@ data class ContactUi(
      * renombrar); el mostrado SIN el grupo, para dentro de un grupo, donde el
      * grupo ya se sabe; y los grupos activos que compartis, por su nombre, que
      * [name] lleva detras cuando el nombre sigue siendo el automatico de la
-     * presentacion: «Miembro ab12cd34 · Tres». Lo pidio el usuario el
+     * presentacion: «Miembro ab12cd34 · Tres». Es asi desde el
      * 05-10-2026: con 200 miembros, un «Miembro» suelto no dice de donde es.
      */
     val nombreLocal: String = name,

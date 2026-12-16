@@ -3885,7 +3885,7 @@ class SecureStorage(almacenInicial: Almacen) {
     /**
      * 2.15: para cada peer, los grupos activos en los que esta activo, en el
      * orden en que entro a cada uno. Con esto un «Miembro ab12cd34» dice de
-     * que grupo es (desde el 05-10-2026).
+     * que grupo es (05-10-2026).
      */
     fun gruposActivosPorMiembro(): Map<String, List<String>> = locked {
         val result = mutableMapOf<String, MutableList<String>>()

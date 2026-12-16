@@ -1,40 +1,55 @@
 # PrivChat Messenger — core
 
-The shared core of **PrivChat Messenger** (<https://privchat.wiki>): end-to-end encrypted,
+The shared core and the build of **PrivChat Messenger** (<https://privchat.wiki>): end-to-end encrypted,
 peer-to-peer messaging over Tor, with no accounts.
 
-Every app (Android, desktop, iPhone, bot) compiles this same code.
+Every app (Android, desktop, iPhone, bot) compiles this same core. **Start here to build any of them.**
 
-| folder | what it is |
+| path | what it is |
 |---|---|
+| [`BUILDING.md`](BUILDING.md), `get-sources.sh` | how to build, and the script that brings the other modules |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/PROTOCOL.md`](docs/PROTOCOL.md) | how it works inside, and what travels on the wire |
 | `nucleo/src/commonMain/` | cryptography, protocol, storage, transports and chat logic, common to all platforms (Kotlin Multiplatform) |
 | `nucleo/src/jvmMain/` | the implementations for Android, desktop and the bot |
 | `nucleo/src/iosMain/`, `nucleo/src/nativeInterop/` | the implementations for the iPhone and their bindings to the native libraries |
-| `gradle/libs.versions.toml`, `gradle/verification-metadata.xml` | which third-party libraries go into the binaries, with their checksums |
+| `nucleo/src/*Test/` | the tests |
+| `gradle/`, `gradlew`, `*.gradle.kts` | the build, with the checksum of every library in `gradle/verification-metadata.xml` |
+| `herramientas/` | generators of the third-party notice, the language model packages and the built-in world map |
 
 This snapshot corresponds to **Android 2.36.1 (build 109), desktop 1.28.0, iPhone 1.6.1 (55) and PrivChat Live 1.28.0**.
+
+## Build it
+
+The build lives in `privchat-core`:
+
+```bash
+git clone https://codeberg.org/privchat-messenger/privchat-core PrivChat
+cd PrivChat
+./get-sources.sh all
+```
+
+`get-sources.sh` lays the other repositories over it, each in its own place in
+the source tree. [`BUILDING.md`](https://codeberg.org/privchat-messenger/privchat-core/src/branch/main/BUILDING.md)
+has the steps for each platform, the native libraries and the tests.
 
 ## The other repositories
 
 - `privchat-android` — the Android app
 - `privchat-desktop` — the desktop app (Windows, Linux, macOS) and the interface, which the iPhone app also uses
-- `privchat-ios` — the iPhone app shell (Swift entry point, screen-sharing extension, resources)
+- `privchat-ios` — the iPhone app shell (Swift entry point, screen-sharing extension, resources, Xcode project)
 - `privchat-bot` — the bot daemon
 - `privchat-native` — the native libraries (Tor, cryptography, camera, voice, wallet)
 - `privchat-live` — PrivChat Live, the bootable USB system
 
-Every repository keeps the paths of the single source tree they come from, so
-they can be laid over one another.
+Every repository gets one snapshot per release. Comments and names in the code
+are in Spanish.
 
-## What is not here
+## Documentation
 
-These repositories are published so that the code can be **read and
-audited**. They contain the code that ends up in the published binaries and
-nothing else: no tests, no build or packaging scripts, no signing material, no
-internal documents. Each is a snapshot published with every release, without
-development history.
-
-Comments are written in Spanish.
+- [Architecture](https://codeberg.org/privchat-messenger/privchat-core/src/branch/main/docs/ARCHITECTURE.md)
+- [Protocol](https://codeberg.org/privchat-messenger/privchat-core/src/branch/main/docs/PROTOCOL.md)
+- [How to contribute](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
 ## Licence
 
@@ -48,8 +63,5 @@ version. See [`LICENSE`](LICENSE).
 Third-party components keep their own licences; the full notice is shipped
 inside each app.
 
-The name "PrivChat Messenger" and the logo are not covered by that licence.
-
-## Security
-
-See [`SECURITY.md`](SECURITY.md).
+The name "PrivChat Messenger" and the logo are not covered by that licence. If
+you distribute a modified version, give it another name and icon.

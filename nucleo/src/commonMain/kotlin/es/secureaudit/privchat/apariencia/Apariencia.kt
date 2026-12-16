@@ -45,7 +45,7 @@ data class Apariencia(
      */
     val estadoTor: Boolean = true,
     /**
-     * El color de la app (O4, decisión del usuario del 14-11): botones,
+     * El color de la app (O4, decisión propia del 14-11): botones,
      * enlaces, pestañas, interruptores. **No** el de «verificado», «entregado»
      * ni «conectado», que sigue en el verde de siempre ([PaletaApariencia.VERIFICADO_OSCURO]).
      */
